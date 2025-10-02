@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lakshan J - Portfolio Website</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script
+      src="https://kit.fontawesome.com/be33dbafb5.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img
+            src="./images/ChatGPT Image Sep 21, 2025, 01_07_03 PM (1) (1).png"
+            class="logo"
+          />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Projects</a></li>
+            <li><a href="#portfolio">Certs & Profile</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+          <p>Computer Science Engineering Graduate</p>
+          <h1>Hi, I'm <span>Lakshan J</span><br />From Chennai, India</h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- ------------------About--------------------- -->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <h1 class="sub-title">About Me</h1>
+            <img src="./images/Lakshan about 2.png" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              Aspiring Software Engineer with a strong enthusiasm for
+              cybersecurity and web application development. Possess hands-on
+              experience in building, deploying, and optimizing machine learning
+              models, coupled with a proven ability to solve complex problems
+              through innovative and efficient solutions. Passionate about
+              leveraging cutting-edge technologies to create impactful
+              applications and enhance system security. Eager to contribute to a
+              forward-thinking organization that fosters professional growth,
+              encourages continuous learning, and values innovative thinking and
+              technical expertise in achieving organizational success.
+            </p>
+
+            <div class="tab-titles">
+              <div class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </div>
+              <div
+                class="tab-links"
+                onclick="opentab('professinal-experience')"
+              >
+                Professional Experience
+              </div>
+              <div class="tab-links" onclick="opentab('education')">
+                Education
+              </div>
+            </div>
+
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Technical Skills:</span> <br />
+                  <!-- Java, C Programming, C++, SQL, Python (Basic Proficiency),
+                  HTML, CSS, Javascript, Git. -->
+                  Skilled in Java, C, C++, SQL, and Python (basic proficiency)
+                  with a strong foundation in programming, problem-solving, and
+                  database management. Experienced in web development using
+                  HTML, CSS, JavaScript, and proficient with Git for version
+                  control and collaborative development.
+                </li>
+                <li>
+                  <span>Soft Skills:</span> <br />
+                  <!-- Communication, Leadership, Team Work, Decision Making,
+                  Adapdability, Problem Solving. -->
+
+                  Strong interpersonal skills with effective communication,
+                  leadership, teamwork, and decision-making abilities. Highly
+                  adaptable and skilled in problem-solving, with the capacity to
+                  thrive in dynamic and challenging environments.
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="professinal-experience">
+              <ul>
+                <li>
+                  <span>INTERNSHIP at Master Roots </span> <br />
+                  Gained valuable exposure to professional office dynamics while
+                  contributing to web application development projects using
+                  HTML and CSS. Applied technical skills to real-world
+                  scenarios, collaborated effectively with a team, and enhanced
+                  both technical proficiency and workplace adaptability.
+                </li>
+                <li>
+                  <span>Freelance Machine Learning Developer</span> <br />
+                  Developed and deployed machine learning models tailored to
+                  diverse business requirements across multiple industries.
+                  Collaborated closely with clients to understand challenges,
+                  design customized solutions, and deliver models that
+                  significantly improved efficiency, supported data-driven
+                  decision-making, and streamlined automation processes.
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2021 - 2025</span> <br />
+                  SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES <br />
+                  B.E. in Computer Science and Engineering – CGPA: 8.2/10
+                </li>
+                <li>
+                  <span>2020 - 2021</span> <br />
+                  VELAMMAL MATRIC. HR. SEC. SCHOOL <br />
+                  Higher Secondary (XII) – Percentage: 84.3%
+                </li>
+                <li>
+                  <span>2018 - 2019</span> <br />
+                  VELAMMAL MATRIC. HR. SEC. SCHOOL <br />
+                  Senior Secondary (X) – Percentage: 83.6%
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ------------------Services--------------------- -->
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="servies-list">
+          <div>
+            <i class="fa-solid fa-book-open"></i>
+            <h2>Research Project</h2>
+            <p class="desktop">
+              A comparative study analyzing the prediction of Land Use and Land
+              Cover using Convolutional Neural Network and Random Forest
+              Algorithm to determine the most effective approach
+            </p>
+            <p class="mobile">
+              Comparative analysis of Land Use and Land Cover prediction using
+              CNN and Random Forest algorithms
+            </p>
+            <a
+              href="https://docs.google.com/document/d/1UcB0BMc-OlAfgrU0zSHB-EiKDlgTwplDr13TdXuIS24/edit?tab=t.0"
+              >Learn more</a
+            >
+          </div>
+
+          <div>
+            <i class="fa-regular fa-headphones"></i>
+            <h2>Soniwave Mini</h2>
+            <p class="desktop">
+              Designed and developed a solar-powered portable Bluetooth speaker,
+              integrating energy efficiency with enhanced user experience
+            </p>
+            <p class="mobile">
+              Developed a portable Bluetooth speaker with solar charging for
+              efficiency and usability
+            </p>
+            <a
+              href="https://docs.google.com/document/d/1qfdGuTyWQz09IuNxQsS-lqoTRsVa_Y_etg6bgwSKNpM/edit?tab=t.0://www.google.com"
+              >Learn more</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ------------------Certs & Profile--------------------- -->
+
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">Certifications & Profiles</h1>
+
+        <div class="servies-list">
+          <div>
+            <i class="fa-solid fa-certificate"></i>
+            <h2>Certifications</h2>
+            <p class="desktop">
+              A demonstration of continuous learning and skill enhancement
+              across emerging technologies, communication, and professional
+              development to strengthen technical expertise and industry
+              readiness
+            </p>
+            <p class="mobile">
+              Highlighting growth through learning, technical expertise, and
+              professional development
+            </p>
+            <a
+              href="https://drive.google.com/drive/folders/178UZWkHziWaKPW762Ejwe4k48yrAYB8h?usp=sharing"
+              >Click Here to Explore</a
+            >
+          </div>
+
+          <div>
+            <i class="fa-brands fa-github"></i>
+            <h2>GitHub</h2>
+            <p class="desktop">
+              A collection of coding projects, experiments, and implementations
+              demonstrating problem-solving skills, technical expertise, and
+              innovative approaches across diverse domains
+            </p>
+            <p class="mobile">
+              A showcase of coding projects and experiments reflecting skills,
+              creativity, and problem-solving ability
+            </p>
+            <a href="https://github.com/Lakshan1042?tab=repositories"
+              >Click Here to Explore</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ------------------Contact--------------------- -->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-envelope"></i>jrlakshan1042@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i>+91 6381276301</p>
+            <p>
+              <i class="fa-solid fa-location-dot"></i>Koyambedu, Chennai, Tamil
+              Nadu
+            </p>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/lakshan-j-2004-professional/"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+            </div>
+            <a
+              href="./images/Lakshan J - Resume 2025.pdf"
+              download
+              class="btn btn-2"
+              >Download CV</a
+            >
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email "
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn-2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>
+          © 2025 Lakshan. Built with code, creativity, and commitment
+          <i class="fa-solid fa-heart"></i>.
+        </p>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbw5UIKp_2gfeGAl0uPj0mJGHzywvLiRpTKU6lrE4iewo-swsYBQYSS_akeN4D0Ug9fEFw/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "Message sent successfully!";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
